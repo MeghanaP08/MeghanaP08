@@ -21,6 +21,7 @@ I'm a curious learner passionate about technology, personal growth and creating 
 - Becoming a better developer every day.
 
 💻 Tech Stack & Skills
+
 **Frontend Development** - HTML  CSS  JavaScript  React.js
 **Programming Languages** - Java  Python 
 **Database** - SQL 
