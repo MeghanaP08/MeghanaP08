@@ -2,7 +2,7 @@
 
 🌷 Learning, building, growing and becoming the person I dream of being.
 
-I'm a curious learner passionate about technology, personal growth, and creating things that make a difference. I believe in working quietly and improving a little every single day.
+I'm a curious learner passionate about technology, personal growth and creating things that make a difference. I believe in working quietly and improving a little every single day.
 
 ---
 
