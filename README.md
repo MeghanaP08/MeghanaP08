@@ -40,7 +40,3 @@ I'm a curious learner passionate about technology, personal growth and creating 
 <p align="center">
   ✨ Dream Big • Stay Consistent • Keep Building ✨
 </p>
-
-<p align="center">
-  <i>Creating a life I'm proud of, one day at a time. 🌷</i>
-</p>
