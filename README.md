@@ -18,11 +18,8 @@
 💻 Tech Stack & Skills
 
 - **Frontend Development** - HTML, CSS, JavaScript, React.js
-  
 - **Programming Languages** - Java, Python
-  
 - **Database** - SQL
-  
 - **Cloud Technology** - AWS
 
 📫 Let's Connect
